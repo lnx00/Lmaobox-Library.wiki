@@ -1,1 +1,1 @@
-Welcome to the lnxBox wiki!
+Welcome to LNX's Lmaobox Framework wiki!

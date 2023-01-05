@@ -1,3 +1,13 @@
 ### LNXlib.TF2.WEntity
 
-Wrapper for any type of entity.
+Wrapper for any type of entity. It contains all default entity functions and variables as well as the following extensions:
+
+## Functions
+
+- `.FromEntity(entity)` Creates a WEntity from a native entity
+
+## Methods
+
+- `:Unwrap()` Returns the native entity that has been wrapped.
+- `:GetSimulationTime()` Returns the simulation time of the entity.
+- `:IsVisible(fromEntity)` Returns if the entity is visible from the given origin entity.

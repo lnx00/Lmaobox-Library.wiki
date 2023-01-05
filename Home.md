@@ -18,7 +18,14 @@ Make sure to change the minimum version number accordingly.
 It is also recommended to create local variables for the modules/namespaces you want to use:
 ```lua
 local WPlayer = Lib.TF2.WPlayer
-local KeyHelper = Lib.Utils.KeyHelper
+local Utils = Lib.Utils
+local KeyHelper = Utils.KeyHelper
+```
+
+...or even shorter:
+
+```lua
+local WPlayer, Utils, KeyHelper = Lib.TF2.WPlayer, Lib.Utils, Lib.Utils.KeyHelper
 ```
 
 ## Annotations

@@ -2,6 +2,6 @@
 
 The `TF2` namespace contains game related utilities.
 
-## Methods
+## Functions
 
 - `.Exit()` Exits the game.

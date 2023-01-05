@@ -1,7 +1,7 @@
 ## LNXlib Wiki
 
 **Libraries**
-- dkjson
+- [dkjson](dkjson)
 
 **TF2**
 * Wrappers

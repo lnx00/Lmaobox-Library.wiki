@@ -26,7 +26,7 @@
 * [Web](Web)
 
 **Global**
-* Delayed Call
+* [Delayed Call](Delayed-Call)
 * Extensions
 * Stack
 * Enums

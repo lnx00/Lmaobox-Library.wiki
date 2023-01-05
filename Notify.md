@@ -2,6 +2,8 @@
 
 Allows you to display temporary notifications on the screen.
 
+![Preview](https://i.imgur.com/82THiU6.png)
+
 ## Functions
 
 - `.Alert(title)` Shows a notifcation with a single title.

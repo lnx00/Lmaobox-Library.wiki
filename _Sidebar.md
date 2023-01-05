@@ -28,5 +28,5 @@
 **Global**
 * [Delayed Call](Delayed-Call)
 * [Extensions](Extensions)
-* Stack
+* [Stack](Stack)
 * Enums

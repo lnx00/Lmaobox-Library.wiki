@@ -5,10 +5,10 @@
 
 **[TF2](TF2)**
 * [Wrappers](Wrappers)
-  * Entity
-  * Player
-  * PlayerResource
-  * Weapon
+  * [Entity](WEntity)
+  * [Player](WPlayer)
+  * [PlayerResource](WPlayerResource)
+  * [Weapon](WWeapon)
 * [Globals](Globals)
 * [Helpers](Helpers)
 

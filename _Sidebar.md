@@ -9,7 +9,7 @@
   * Player
   * PlayerResource
   * Weapon
-* Globals
+* [Globals](Globals)
 * Helpers
 
 **UI**

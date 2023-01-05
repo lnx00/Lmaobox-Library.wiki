@@ -22,7 +22,7 @@
 * [Conversion](Conversion)
 * [File System](File-System)
 * [Key Helper](Key-Helper)
-* Timer
+* [Timer](Timer)
 * Utils
 * Web
 

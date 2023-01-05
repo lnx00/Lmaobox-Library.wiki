@@ -23,7 +23,6 @@
 * [File System](File-System)
 * [Key Helper](Key-Helper)
 * [Timer](Timer)
-* Utils
 * Web
 
 **Global**

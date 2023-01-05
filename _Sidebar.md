@@ -12,7 +12,7 @@
 * [Globals](Globals)
 * [Helpers](Helpers)
 
-**UI**
+**[UI](UI)**
 * [Fonts](Fonts)
 * [Notify](Notify)
 * [Textures](Textures)

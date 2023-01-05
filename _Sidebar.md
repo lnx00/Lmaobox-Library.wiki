@@ -18,7 +18,7 @@
 * [Textures](Textures)
 
 **Utils**
-* Config
+* [Config](Config)
 * Conversion
 * File System
 * Key Helper

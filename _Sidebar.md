@@ -15,7 +15,7 @@
 **UI**
 * [Fonts](Fonts)
 * [Notify](Notify)
-* Textures
+* [Textures](Textures)
 
 **Utils**
 * Config

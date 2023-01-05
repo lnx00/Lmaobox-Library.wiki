@@ -3,5 +3,5 @@
 Contains global game info.
 
 ## Members
-- `LastCommandNumber` Command number of the last UserCmd
-- `CommandNumber` Command number of the current UserCmd
+- `.LastCommandNumber` Command number of the last UserCmd
+- `.CommandNumber` Command number of the current UserCmd

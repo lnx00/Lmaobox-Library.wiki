@@ -25,7 +25,7 @@
 * [Timer](Timer)
 * [Web](Web)
 
-**Global**
+**[Global](Global)**
 * [Delayed Call](Delayed-Call)
 * [Extensions](Extensions)
 * [Stack](Stack)

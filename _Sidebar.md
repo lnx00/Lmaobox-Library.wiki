@@ -10,7 +10,7 @@
   * PlayerResource
   * Weapon
 * [Globals](Globals)
-* Helpers
+* [Helpers](Helpers)
 
 **UI**
 * Fonts

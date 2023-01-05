@@ -13,7 +13,7 @@
 * [Helpers](Helpers)
 
 **UI**
-* Fonts
+* [Fonts](Fonts)
 * Notify
 * Textures
 

@@ -15,6 +15,12 @@ assert(Lib.GetVersion() >= 0.80, "LNXlib version is too old, please update it!")
 This included the LNXlib as the variable `Lib` and will make sure that the user has the correct version installed.
 Make sure to change the minimum version number accordingly.
 
+It is also recommended to create local variables for the modules/namespaces you want to use:
+```lua
+local WPlayer = Lib.TF2.WPlayer
+local KeyHelper = Lib.Utils.KeyHelper
+```
+
 ## Annotations
 
 As you might have noticed, LNXlib contains detailed annotations to provide easy type and parameter checking.

@@ -17,7 +17,7 @@
 * [Notify](Notify)
 * [Textures](Textures)
 
-**Utils**
+**[Utils](Utils)**
 * [Config](Config)
 * [Conversion](Conversion)
 * [File System](File-System)

@@ -29,4 +29,3 @@
 * [Delayed Call](Delayed-Call)
 * [Extensions](Extensions)
 * [Stack](Stack)
-* Enums

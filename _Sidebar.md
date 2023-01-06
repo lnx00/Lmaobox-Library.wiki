@@ -29,4 +29,5 @@
 * [Delayed Call](Delayed-Call)
 * [Extensions](Extensions)
 * [Stack](Stack)
+* [Deque](Deque)
 * [Enums](Enums)

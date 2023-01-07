@@ -1,4 +1,4 @@
-### LNXlib.Utils.FS
+### LNXlib.Utils.FileSystem
 
 Utilities to read, write and modify files.
 

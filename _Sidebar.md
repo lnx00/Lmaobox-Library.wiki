@@ -21,6 +21,7 @@
 * [Config](Config)
 * [Conversion](Conversion)
 * [File System](File-System)
+* [Input](Input)
 * [Key Helper](Key-Helper)
 * [Timer](Timer)
 * [Web](Web)

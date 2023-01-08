@@ -1,14 +1,18 @@
 ### LNXlib.Utils.Logger
 
-Simple logging utility.
+Simple logging utility. Every log mode has a dedicated log level. You can set a minimum log level (1 by default) using the `.Level` field of a Logger instance.
 
 ## Functions
 
 - `.new(name)` Creates a new Logger instance with the given name.
 
+## Fields
+
+- `.Level` Minimum log level
+
 ## Methods
 
-- `:Trace(msg)` Logs a traceback
-- `:Info(msg)`
-- `:Warn(msg)`
-- `:Error(msg)`
+- `:Debug(msg)` Used for debugging. (Level 0)
+- `:Info(msg)` Various info messages (Level 1)
+- `:Warn(msg)` Important warning (Level 2)
+- `:Error(msg)` Fatal errors (Level 3)

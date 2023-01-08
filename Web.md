@@ -7,4 +7,4 @@ This method will open a console window for a brief moment every time you perform
 ## Functions
 
 - `.Get(url)` Returns the content of the URL.
-- `.Post(url, data)` Creates a post request with the given data string.
+- `.Post(url, data)` Performs a post request with the given data string.

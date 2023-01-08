@@ -23,6 +23,7 @@
 * [File System](File-System)
 * [Input](Input)
 * [Key Helper](Key-Helper)
+* [Logger](Logger)
 * [Timer](Timer)
 * [Web](Web)
 

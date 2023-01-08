@@ -6,7 +6,7 @@ Allows you to save and load options into a JSON file.
 
 - `.new(name)` Creates a config instance with the given name. The name should be unique and represent your script.
 
-## Variables
+## Fields
 
 - `.AutoSave` Set this to `true` to automatically save the config after changing a value.
 - `.AutoLoad` Set this to `true` to automatically load the config before retrieving a value.

@@ -16,3 +16,14 @@ Simple logging utility. Every log mode has a dedicated log level. You can set a 
 - `:Info(msg)` Various info messages (Level 1)
 - `:Warn(msg)` Important warning (Level 2)
 - `:Error(msg)` Fatal errors (Level 3)
+
+## Example
+
+```lua
+local Log = Logger.new("Test")
+
+Log:Info("Everything works as intended!")
+Log:Warn("...or does it?")
+Log:Error("Nope, it doesn't.")
+```
+![Preview](https://i.imgur.com/TdidNDc.png)

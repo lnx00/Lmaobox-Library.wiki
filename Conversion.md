@@ -10,5 +10,5 @@ Contains utils to convert various values.
 - `.RGB_to_Hex(r, g, b)` Converts the given RGB values to a Hex string.
 - `.HSV_to_RGB(h, s, v)` Converts the given HSV values to RGB values.
 - `.RGB_to_HSV(r, g, b)` Converts the given RGB values to HSV values.
-- `.TimeToTicks(time)` Calculates the given time into game ticks.
-- `.TicksToTime(ticks)` Calculates the given ticks into time.
+- `.Time_to_Ticks(time)` Calculates the given time into game ticks.
+- `.Ticks_to_Time(ticks)` Calculates the given ticks into time.

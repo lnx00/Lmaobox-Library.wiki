@@ -1,10 +1,11 @@
 ### LNXlib.UI.Textures
 
-> Textures are still work-in-progress and will not work properly yet!
-
 Allows you to generate various types of textures.
+Please note that generating textures is performance intensive and should only be done once when starting your script!
 
-Please note that generating textures is very performance intensive and might take a few seconds for large textures. Only generate textures **a single time** when launching your script!
+`size` is a table with 2 items: width and height
+
+`color` is a table with 3 (or 4) entries: r, g, b (and optionally alpha)
 
 ## Functions
 

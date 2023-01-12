@@ -16,10 +16,14 @@ Please note that generating textures is performance intensive and should only be
 
 ```lua
 local circleTexture = UI.Textures.Circle(50, { 255, 0, 0, 255 })
+local gradientTexture = UI.Textures.LinearGradient({ 5, 115, 230 }, { 0, 25, 120 }, { 128, 128 })
 
 function Draw()
   local w, h = draw.GetTextureSize(circleTexture)
   draw.TexturedRect(circleTexture, 200, 200, 200 + w, 200 + h)
+
+  draw.TexturedRect(gradientTexture , 200, 400, 200 + 128, 400 + 128)
 end
 ```
-![Preview](https://i.imgur.com/wUqK44P.png)
+![Circle](https://i.imgur.com/wUqK44P.png)
+![Gradient](https://i.imgur.com/RtwJXgO.png)

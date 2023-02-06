@@ -5,7 +5,7 @@ Wrapper for the PlayerResource entity. Inherits from WEntity.
 ## Functions
 
 - `.FromEntity(entity)` Creates a WPlayerResource from a given native Entity.
-- `.Get()` Returns the current player resource entity.
+- `.Get()` Returns the current player resource entity or `nil` if it doesn't exists.
 
 ## Methods
 

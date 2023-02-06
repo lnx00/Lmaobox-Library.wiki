@@ -5,7 +5,7 @@ Wrapper for the player entity. Inherits from WEntity.
 ## Functions
 
 - `.FromEntity(entity)` Creates a WPlayer from a given native Entity. The entity needs to be a player!
-- `.GetLocal()` Returns a WPlayer of the local player
+- `.GetLocal()` Returns a WPlayer of the local player or `nil` if it doesn't exist.
 
 ## Methods
 

@@ -1,0 +1,8 @@
+### LNXlib.Utils.Math
+
+Math utilities and functions that are commonly used.
+
+## Functions 
+
+- `.NormalizeAngle(angle)` Normalizes an angle to be between -180 and 180
+- `.RemapValClamped(val, A, B, C, D)` Remaps a value from one range to another

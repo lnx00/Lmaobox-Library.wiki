@@ -24,6 +24,7 @@
 * [Input](Input)
 * [Key Helper](Key-Helper)
 * [Logger](Logger)
+* [Math](Math)
 * [Timer](Timer)
 * [Web](Web)
 

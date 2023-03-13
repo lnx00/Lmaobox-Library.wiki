@@ -1,4 +1,4 @@
-These are extensions to add useful features which are missing in pure Lua.
+These are extensions to add useful features which are missing in native Lua.
 
 ## Extensions
 

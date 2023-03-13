@@ -1,4 +1,4 @@
-Welcome to the LNXlib Wiki!
+Welcome to the lnxLib Wiki!
 
 ## Usage
 
@@ -7,8 +7,8 @@ Then you're able to access it in your Lua scripts. Here's a snippet to do this:
 
 ```lua
 ---@type boolean, LNXlib
-local libLoaded, Lib = pcall(require, "LNXlib")
-assert(libLoaded, "LNXlib not found, please install it!")
+local libLoaded, lnxLib = pcall(require, "lnxLib")
+assert(libLoaded, "lnxLib not found, please install it!")
 assert(Lib.GetVersion() >= 0.965, "LNXlib version is too old, please update it!")
 ```
 
@@ -17,15 +17,15 @@ Make sure to change the minimum version number accordingly.
 
 It is also recommended to create local variables for the modules/namespaces you want to use:
 ```lua
-local WPlayer = Lib.TF2.WPlayer
-local Utils = Lib.Utils
+local WPlayer = lnxLib.TF2.WPlayer
+local Utils = lnxLib.Utils
 local KeyHelper = Utils.KeyHelper
 ```
 
 ...or even shorter:
 
 ```lua
-local WPlayer, Utils, KeyHelper = Lib.TF2.WPlayer, Lib.Utils, Lib.Utils.KeyHelper
+local WPlayer, Utils, KeyHelper = lnxLib.TF2.WPlayer, lnxLib.Utils, lnxLib.Utils.KeyHelper
 ```
 
 ## Annotations

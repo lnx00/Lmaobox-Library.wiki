@@ -9,7 +9,7 @@ Then you're able to access it in your Lua scripts. Here's a snippet to do this:
 ---@type boolean, LNXlib
 local libLoaded, Lib = pcall(require, "LNXlib")
 assert(libLoaded, "LNXlib not found, please install it!")
-assert(Lib.GetVersion() >= 0.80, "LNXlib version is too old, please update it!")
+assert(Lib.GetVersion() >= 0.96.5, "LNXlib version is too old, please update it!")
 ```
 
 This included the LNXlib as the variable `Lib` and will make sure that the user has the correct version installed.

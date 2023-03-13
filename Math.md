@@ -6,3 +6,5 @@ Math utilities and functions that are commonly used.
 
 - `.NormalizeAngle(angle)` Normalizes an angle to be between -180 and 180
 - `.RemapValClamped(val, A, B, C, D)` Remaps a value from one range to another
+- `.PositionAngles(source, dest)` Calculates the EulerAngle between the source and destination vectors
+- `.AngleFov(from, to)` Calculates the FOV between the two angles

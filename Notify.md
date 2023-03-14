@@ -1,4 +1,4 @@
-### LNXlib.UI.Notify
+### lnxLib.UI.Notify
 
 Allows you to display temporary notifications on the screen.
 

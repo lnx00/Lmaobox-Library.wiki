@@ -1,4 +1,4 @@
-### LNXlib.Utils.Logger
+### lnxLib.Utils.Logger
 
 Simple logging utility. Every log mode has a dedicated log level. You can set a minimum log level (1 by default) using the `.Level` field of a Logger instance.
 

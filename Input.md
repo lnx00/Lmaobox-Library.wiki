@@ -1,4 +1,4 @@
-### LNXlib.Utils.Input
+### lnxLib.Utils.Input
 
 Utilities to get pressed keys and convert keycodes to names and strings.
 

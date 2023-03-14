@@ -1,1 +1,1 @@
-LNXlib extends the global namespace with some new utilities and data structures.
+lnxLib extends the global namespace with some new utilities and data structures.

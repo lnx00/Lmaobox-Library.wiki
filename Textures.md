@@ -1,4 +1,4 @@
-### LNXlib.UI.Textures
+### lnxLib.UI.Textures
 
 Allows you to generate various types of textures.
 Please note that generating textures is performance intensive and should only be done once when starting your script!

@@ -1,4 +1,4 @@
-### LNXlib.Utils.Conversion
+### lnxLib.Utils.Conversion
 
 Contains utils to convert various values.
 

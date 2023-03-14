@@ -1,4 +1,4 @@
-### LNXlib.TF2.WPlayer
+### lnxLib.TF2.WPlayer
 
 Wrapper for the player entity. Inherits from WEntity.
 

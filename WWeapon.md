@@ -1,4 +1,4 @@
-### LNXlib.TF2.WWeapon
+### lnxLib.TF2.WWeapon
 
 Wrapper for the weapon entity. Inherits from [WEntity](WEntity).
 

@@ -1,4 +1,4 @@
-### LNXlib.TF2.WPlayerResource
+### lnxLib.TF2.WPlayerResource
 
 Wrapper for the PlayerResource entity. Inherits from WEntity.
 

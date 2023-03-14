@@ -1,4 +1,4 @@
-### LNXlib.Utils.Math
+### lnxLib.Utils.Math
 
 Math utilities and functions that are commonly used.
 

@@ -1,4 +1,4 @@
-### LNXlib.TF2.WEntity
+### lnxLib.TF2.WEntity
 
 Wrapper for any type of entity. It contains all default entity functions and variables as well as the following extensions:
 

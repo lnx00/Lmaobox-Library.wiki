@@ -1,4 +1,4 @@
-### LNXlib.UI.Fonts
+### lnxLib.UI.Fonts
 
 Contains some commonly used fonts.
 

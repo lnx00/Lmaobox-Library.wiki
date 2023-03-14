@@ -1,4 +1,4 @@
-### LNXlib.Utils.Web
+### lnxLib.Utils.Web
 
 Basic web requests using curl. This is only a workaround until a proper web API is added to lmaobox.
 

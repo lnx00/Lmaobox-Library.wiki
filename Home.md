@@ -6,10 +6,10 @@ To use the library, simply download the latest [release](https://github.com/lnx0
 Then you're able to access it in your Lua scripts. Here's a snippet to do this:
 
 ```lua
----@type boolean, LNXlib
+---@type boolean, lnxLib
 local libLoaded, lnxLib = pcall(require, "lnxLib")
 assert(libLoaded, "lnxLib not found, please install it!")
-assert(Lib.GetVersion() >= 0.965, "LNXlib version is too old, please update it!")
+assert(lnxLib.GetVersion() >= 0.965, "lnxLib version is too old, please update it!")
 ```
 
 This included the lnxLib as the variable `Lib` and will make sure that the user has the correct version installed.

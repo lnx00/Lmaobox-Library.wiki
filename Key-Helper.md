@@ -1,4 +1,4 @@
-### LNXlib.Utils.KeyHelper
+### lnxLib.Utils.KeyHelper
 
 Allows you to easily retrieve key states.
 

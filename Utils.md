@@ -1,4 +1,4 @@
-### LNXlib.Utils
+### lnxLib.Utils
 
 The Utils namespace contains various utilities.
 

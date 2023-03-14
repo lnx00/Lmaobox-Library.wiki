@@ -1,4 +1,4 @@
-### LNXlib.TF2.Globals
+### lnxLib.TF2.Globals
 
 Contains global game info.
 

@@ -1,4 +1,4 @@
-### LNXlib.TF2
+### lnxLib.TF2
 
 The `TF2` namespace contains game related utilities.
 

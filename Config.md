@@ -1,4 +1,4 @@
-### LNXlib.Utils.Config
+### lnxLib.Utils.Config
 
 Allows you to save and load options into a JSON file.
 

@@ -8,4 +8,4 @@ Utilities to read, write and modify files.
 - `.Write(path, content)` Writes the given content to the file and returns whether it was successful.
 - `.Delete(path)` Deletes the given file.
 - `.Exists(path)` Returns whether the given file exists.
-- `.GetWorkDir()` Returns the working directory of LNXlib (used for configs etc.)
+- `.GetWorkDir()` Returns the working directory of lnxLib (used for configs etc.)

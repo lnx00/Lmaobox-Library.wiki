@@ -1,4 +1,4 @@
-### LNXlib.Utils.KeyValues
+### lnxLib.Utils.KeyValues
 
 Easily serialize tables into KeyValue strings
 

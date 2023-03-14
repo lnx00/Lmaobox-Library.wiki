@@ -1,4 +1,4 @@
-## LNXlib Wiki
+## lnxLib Wiki
 
 **Libraries**
 - [dkjson](dkjson)
@@ -34,4 +34,3 @@
 * [Extensions](Extensions)
 * [Stack](Stack)
 * [Deque](Deque)
-* [Enums](Enums)

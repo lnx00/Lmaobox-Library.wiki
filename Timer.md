@@ -1,4 +1,4 @@
-### LNXlib.Utils.Timer
+### lnxLib.Utils.Timer
 
 Allows to run code at a given interval. Use this if you want to "wait" in your code or do something every x seconds.
 

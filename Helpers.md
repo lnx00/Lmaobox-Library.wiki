@@ -1,4 +1,4 @@
-### LNXlib.TF2.Helpers
+### lnxLib.TF2.Helpers
 
 Various utilities to do what the Lmaobox API doesn't.
 

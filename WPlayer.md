@@ -9,12 +9,13 @@ Wrapper for the player entity. Inherits from WEntity.
 
 ## Methods
 
-- `:IsOnGround()` Returns whether the player is on the ground
-- `:GetActiveWeapon()` Returns the active weapon as a [WWeapon](WWeapon)
+- `:IsOnGround()` Returns whether the player is on the ground.
+- `:GetActiveWeapon()` Returns the active weapon as a [WWeapon](WWeapon).
 - `:GetObserverMode()` Returns the spectator mode of the player (first person, third person, etc.).
-- `:GetObserverTarget()` Returns the spacted target as a WPlayer
-- `:GetHitboxPos(hitboxID)` Returns the position of the hitbox as a Vector3
-- `:GetViewOffset()` Returns the view offset of the player
-- `:GetEyePos()` Returns position of the players view as Vector3
-- `:GetEyeAngles()` Returns the eye angles of the player as EulerAngles
-- `:GetViewPos()` Returns the position the player is looking at
+- `:GetObserverTarget()` Returns the spactated target as a [WPlayer](WPlayer).
+- `:GetNextAttack()` Returns the time when the player can attack again.
+- `:GetHitboxPos(hitboxID)` Returns the position of the hitbox as a Vector3.
+- `:GetViewOffset()` Returns the view offset of the player.
+- `:GetEyePos()` Returns position of the players view as Vector3.
+- `:GetEyeAngles()` Returns the eye angles of the player as EulerAngles.
+- `:GetViewPos()` Returns the position the player is looking at.

@@ -1,5 +1,7 @@
 ### lnxLib.TF2.Globals
 
+> ⚠️ Deprecated! This utility will be removed soon. Use `clientstate.GetLastOutgoingCommand()` instead.
+
 Contains global game info.
 
 ## Variables

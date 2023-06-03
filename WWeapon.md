@@ -10,3 +10,4 @@ Wrapper for the weapon entity. Inherits from [WEntity](WEntity).
 
 - `:GetOwner()` Returns the owner entity of the weapon.
 - `:GetDefIndex()` Returns the item definition index.
+- `:GetNextPrimaryAttack()` Returns the time when the next primary attack is possible.

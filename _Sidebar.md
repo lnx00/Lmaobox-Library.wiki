@@ -27,7 +27,6 @@
 * [Logger](Logger)
 * [Math](Math)
 * [Timer](Timer)
-* [Web](Web)
 
 **[Global](Global)**
 * [Delayed Call](Delayed-Call)

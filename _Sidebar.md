@@ -9,8 +9,8 @@
   * [Player](WPlayer)
   * [PlayerResource](WPlayerResource)
   * [Weapon](WWeapon)
-* [Globals](Globals)
 * [Helpers](Helpers)
+* [Prediction](Prediction)
 
 **[UI](UI)**
 * [Fonts](Fonts)

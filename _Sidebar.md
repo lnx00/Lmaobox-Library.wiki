@@ -7,10 +7,11 @@
 * [Wrappers](Wrappers)
   * [Entity](WEntity)
   * [Player](WPlayer)
-  * [PlayerResource](WPlayerResource)
+  * [~~PlayerResource~~](WPlayerResource)
   * [Weapon](WWeapon)
 * [Helpers](Helpers)
 * [Prediction](Prediction)
+* [PlayerResource](PlayerResource)
 
 **[UI](UI)**
 * [Fonts](Fonts)

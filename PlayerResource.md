@@ -47,3 +47,13 @@ Make sure to always use `index + 1` since indexing in Lua starts at 1!
 - `.GetPlayerClassWhenKilled()`
 - `.GetConnectionState()` Returns the connection state table.
 - `.GetConnectTime()` Returns the connected time table.
+
+## Examples
+
+Print your score in the console:
+```lua
+local PlayerResource = lnxLib.TF2.PlayerResource
+
+local scores = PlayerResource.GetScore()
+print("My Score: " .. scores[client.GetLocalPlayerIndex() + 1])
+```

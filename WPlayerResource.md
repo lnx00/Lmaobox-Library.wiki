@@ -1,3 +1,5 @@
+# Use [lnxLib.TF2.PlayerResource](../PlayerResource) instead!
+
 ### ~~lnxLib.TF2.WPlayerResource~~
 
 > ⚠️ Deprecated! This will be moved to lnxLib.TF2.PlayerResource soon! For compatibility, WPlayerResource will be available until v1.0.

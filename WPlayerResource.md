@@ -1,4 +1,4 @@
-# Use [lnxLib.TF2.PlayerResource](../PlayerResource) instead!
+# Use [lnxLib.TF2.PlayerResource](PlayerResource) instead!
 
 ### ~~lnxLib.TF2.WPlayerResource~~
 

@@ -1,5 +1,7 @@
 ### lnxLib.UI.Textures
 
+> ⚠️ Some functions are deprecated and have been implemented natively in the Lmaobox API! Use the official functions instead for the best performance.
+
 Allows you to generate various types of textures.
 Please note that generating textures is performance intensive and should only be done once when starting your script!
 
@@ -9,8 +11,8 @@ Please note that generating textures is performance intensive and should only be
 
 ## Functions
 
-- `.LinearGradient(startColor, endColor, size)` Generates a linear gradient.
-- `.Circle(radius, color)` Generates a circle texture with the given radius.
+- `.LinearGradient(startColor, endColor, size)` Generates a linear gradient. You should use `draw.FilledRectFade(...)` instead.
+- `.Circle(radius, color)` Generates a circle texture with the given radius. You should use `draw.ColoredCircle(...)` instead.
 
 ## Examples
 

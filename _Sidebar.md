@@ -16,7 +16,7 @@
 **[UI](UI)**
 * [Fonts](Fonts)
 * [Notify](Notify)
-* [Textures](Textures)
+* [~~Textures~~](Textures)
 
 **[Utils](Utils)**
 * [Config](Config)

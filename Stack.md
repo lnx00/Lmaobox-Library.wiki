@@ -14,3 +14,13 @@ Implementation of the stack data structure.
 - `:empty()` Returns whether the stack is empty.
 - `:clear()` Clears the stack.
 - `:size()` Returns the size of the stack.
+
+## Example
+```lua
+local myStack = Stack.new()
+myStack.push("World")
+myStack.push("Hello")
+
+print(myStack:pop()) -- Prints "Hello"
+print(myStack:pop()) -- Prints "World"
+```

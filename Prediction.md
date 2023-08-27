@@ -1,6 +1,7 @@
 ### `lnxLib.TF2.Prediction`
 
-Movement prediction and simulation for entities
+Movement prediction and simulation for entities.
+Please note that the prediction is still Work-In-Progress and might not work perfectly in all scenarios.
 
 ## Functions
 

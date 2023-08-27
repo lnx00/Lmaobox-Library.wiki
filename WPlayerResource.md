@@ -2,7 +2,7 @@
 
 ### ~~lnxLib.TF2.WPlayerResource~~
 
-> ⚠️ Deprecated! This will be moved to lnxLib.TF2.PlayerResource soon! For compatibility, WPlayerResource will be available until v1.0.
+> ⚠️ Deprecated! This will be replaced with lnxLib.TF2.PlayerResource soon! For compatibility, WPlayerResource will be available until v1.0.
 
 Wrapper for the PlayerResource entity. Inherits from WEntity.
 

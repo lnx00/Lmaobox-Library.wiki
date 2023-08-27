@@ -1,6 +1,6 @@
 ### lnxLib.Utils
 
-The Utils namespace contains various utilities.
+The Utils namespace contains general purpose utilities.
 
 ## Functions
 
